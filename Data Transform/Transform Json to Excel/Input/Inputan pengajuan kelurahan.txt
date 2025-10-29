@@ -1,0 +1,79 @@
+{
+  "formulir": {
+    "data_orangtua_v3": true,
+    "data_ayah_check": false,
+    "data_ibu_check": true,
+    "data_kematian": false,
+    "versioning": "V2",
+    "owner": {
+      "nik": "3173013003960008",
+      "kewarganegaraan": "WNI",
+      "tempat_lahir": "Jakarta",
+      "jenis_kelamin": "1",
+      "no_tlp": "08981911050",
+      "pekerjaan": "Karyawan Swasta",
+      "status_perkawinan": "Jejaka",
+      "bin_binti": "Surjanto Budi Saputro",
+      "name": "Deo Wiryan Satrio",
+      "tgl_lahir": "1996-03-30 00:00:00",
+      "agama": "Islam",
+      "alamat": "Jl.H.Mali",
+      "rt": "15",
+      "rw": "01",
+      "postal_code": "11750",
+      "wilayah": {
+        "village_id": "3174070001",
+        "district_id": "3174070",
+        "city_id": "3174",
+        "province_id": "31",
+        "village_name": "DURI KOSAMBI",
+        "district_name": "Cengkareng",
+        "city_name": "Kota Jakarta Barat",
+        "province_name": "Dki Jakarta",
+        "kode_pos": null,
+        "address": "DURI KOSAMBI, CENGKARENG, KOTA JAKARTA BARAT, DKI JAKARTA"
+      }
+    },
+    "pasangan": {
+      "nik": ""
+    },
+    "data_ayah": {
+      "nik": null
+    },
+    "data_ibu": {
+      "nik": "3173014404770015",
+      "name": "Dwi Suprianti",
+      "tempat_lahir": "Jakarta",
+      "tgl_lahir": "1977-04-04 00:00:00",
+      "agama": "Islam",
+      "pekerjaan": "Ibu Rumah Tangga",
+      "alamat": "Jl.H.Mali",
+      "rt": "15",
+      "rw": "01",
+      "postal_code": "11750",
+      "wilayah": {
+        "village_id": "3174070001",
+        "district_id": "3174070",
+        "city_id": "3174",
+        "province_id": "31",
+        "village_name": "DURI KOSAMBI",
+        "district_name": "Cengkareng",
+        "city_name": "Kota Jakarta Barat",
+        "province_name": "Dki Jakarta",
+        "kode_pos": null,
+        "address": "DURI KOSAMBI, CENGKARENG, KOTA JAKARTA BARAT, DKI JAKARTA"
+      },
+      "kewarganegaraan": "WNI",
+      "is_dki": false
+    },
+    "dataketerangan": {
+      "no_surat_pengantar": "NOMOR 008/RT.015/RW.001/B/X/2025",
+      "pengantar_rt": "15",
+      "pengantar_rw": "01",
+      "tgl_surat_pengantar": "2025-10-23 00:00:00",
+      "nama_pasangan": "Evelin Yulia Afriyani",
+      "lokasi_pengurusan": "Kantor Urusan Agama (KUA) Kec. Cengkareng Kota Jakarta Barat - alamat : Jl. Utama Raya No.74, RT.1/RW.1, Cengkareng Bar., Cengkareng, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11730, Indonesia"
+    }
+  },
+  "nextStatus": {}
+}
